@@ -47,38 +47,35 @@ export default function Home() {
 
         <div>
           <div className={skillTagStyles.skillTagContainer}>
-            <SkillTag category={"code"} label={"React"}></SkillTag>
-            <SkillTag category={"code"} label={"Next.js"}></SkillTag>
-            <SkillTag category={"code"} label={"Prisma"}></SkillTag>
-            <SkillTag category={"code"} label={"CSS"}></SkillTag>
-            <SkillTag category={"code"} label={"Typescript"}></SkillTag>
+            <SkillTag category={"green"} label={"React"}></SkillTag>
+            <SkillTag category={"green"} label={"Next.js"}></SkillTag>
+            <SkillTag category={"green"} label={"Prisma"}></SkillTag>
+            <SkillTag category={"green"} label={"CSS"}></SkillTag>
+            <SkillTag category={"green"} label={"Typescript"}></SkillTag>
           </div>
           <div className={skillTagStyles.skillTagContainer}>
-            <SkillTag category={"technical"} label={"Learning design"}></SkillTag>
-            <SkillTag category={"technical"} label={"Video production"}></SkillTag>
-            <SkillTag category={"technical"} label={"Branding"}></SkillTag>
-            <SkillTag category={"technical"} label={"Graphic design"}></SkillTag>
+            <SkillTag category={"orange"} label={"Learning design"}></SkillTag>
+            <SkillTag category={"orange"} label={"Video production"}></SkillTag>
+            <SkillTag category={"orange"} label={"Branding"}></SkillTag>
+            <SkillTag category={"orange"} label={"Graphic design"}></SkillTag>
           </div>
           <div className={skillTagStyles.skillTagContainer}>
-            <SkillTag category={"software"} label={"Adobe Illustrator"}></SkillTag>
-            <SkillTag category={"software"} label={"Adobe Photoshop"}></SkillTag>
-            <SkillTag category={"software"} label={"Adobe After Effects"}></SkillTag>
-            <SkillTag category={"software"} label={"Adobe Premiere Pro"}></SkillTag>
-            <SkillTag category={"software"} label={"Adobe Captivate"}></SkillTag>
-            <SkillTag category={"software"} label={"Articulate Rise/Storyline"}></SkillTag>
-            <SkillTag category={"software"} label={"Blender"}></SkillTag>
+            <SkillTag category={"darkBlue"} label={"Adobe Illustrator"}></SkillTag>
+            <SkillTag category={"darkBlue"} label={"Adobe Photoshop"}></SkillTag>
+            <SkillTag category={"darkBlue"} label={"Adobe After Effects"}></SkillTag>
+            <SkillTag category={"darkBlue"} label={"Adobe Premiere Pro"}></SkillTag>
+            <SkillTag category={"darkBlue"} label={"Adobe Captivate"}></SkillTag>
+            <SkillTag category={"darkBlue"} label={"Articulate Rise/Storyline"}></SkillTag>
+            <SkillTag category={"darkBlue"} label={"Blender"}></SkillTag>
           </div>
           <div className={skillTagStyles.skillTagContainer}>
-            <SkillTag category={"language"} label={"English - native"}></SkillTag>
-            <SkillTag category={"language"} label={"French - Fluent (DALF C1)"}></SkillTag>
-            <SkillTag category={"language"} label={"Spanish - Intermediate (DELE B1)"}></SkillTag>
-            <SkillTag category={"language"} label={"Mandarin Chinese - Beginner (HSK3)"}></SkillTag>
+            <SkillTag category={"blue"} label={"English - native"}></SkillTag>
+            <SkillTag category={"blue"} label={"French - Fluent (DALF C1)"}></SkillTag>
+            <SkillTag category={"blue"} label={"Spanish - Intermediate (DELE B1)"}></SkillTag>
+            <SkillTag category={"blue"} label={"Mandarin Chinese - Beginner (HSK3)"}></SkillTag>
           </div>
         </div>
 
-        <div>
-          <Carousel images={projectImages}/>
-        </div>
       </TextBox>
     </div>
   );

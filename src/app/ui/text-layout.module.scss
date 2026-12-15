@@ -1,10 +1,12 @@
 .columns {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 1em;
 }
 
 .columns > * {
-    margin: 1em;
+    margin: 1em 0 0 0;
 }
 
 .profilePicture {
@@ -20,6 +22,16 @@
 
 .logoOverlay {
     position: absolute;
-    bottom: 1.4em;
+    bottom: 0;
     right: 0;
+}
+
+.heroImageContainer {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.heroImageContainer > img {
+    width: 100%;
 }

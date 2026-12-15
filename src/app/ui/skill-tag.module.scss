@@ -13,25 +13,51 @@
     font-family: $headers-font;
     border-radius: 1.4em;
     width: fit-content;
-    margin: 0.2em;
+    margin: 0.2em 0.2em;
+    background-color: rgba($color: $light-gray, $alpha: 0);
+    transition: all 0.5s;
 }
 
-.code {
+.green {
     border-color: $green;
     color: $green;
 }
 
-.technical {
+.orange {
     border-color: $orange;
     color: $orange;
 }
 
-.software {
+.darkBlue {
     border-color: $dark-blue;
     color: $dark-blue;
 }
 
-.language {
+.blue {
     border-color: $blue;
     color: $blue;
+}
+
+.green:hover {
+    border-color: $green;
+    background-color: $green;
+    color: $light-gray;
+}
+
+.orange:hover {
+    border-color: $orange;
+    background-color: $orange;
+    color: $light-gray;
+}
+
+.darkBlue:hover {
+    border-color: $dark-blue;
+    background-color: $dark-blue;
+    color: $light-gray;
+}
+
+.blue:hover {
+    border-color: $blue;
+    background-color: $blue;
+    color: $light-gray;
 }
