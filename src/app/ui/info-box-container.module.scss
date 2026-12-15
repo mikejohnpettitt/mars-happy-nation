@@ -1,0 +1,19 @@
+@use "../styles/variables" as *;
+
+.infoBoxContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1em;
+    margin: 1em 0 0 0;
+}
+
+.infoBox {
+    border: 2px $dark-blue solid;
+    width: 366px;
+    height: 366px;
+}
+
+.infoBox > * {
+    margin: 0.5em;
+}
